@@ -22,7 +22,7 @@
   "use strict";
 
   var FW = "1.7.3";
-  var REPO = "https://github.com/jstnfst/te-op1";
+  var REPO = "https://github.com/dzwerg/te-op1";
 
   var GROUPS = {
     library: { label: "LIBRARY", href: "/library" },
@@ -146,7 +146,7 @@
 
   function footerHTML() {
     return '<footer class="site">OP-1 Field firmware&nbsp;' + esc(FW) +
-      ' &middot; <a href="' + REPO + '">github.com/jstnfst/te-op1</a>' +
+      ' &middot; <a href="' + REPO + '">github.com/dzwerg/te-op1</a>' +
       '<p class="footer-credit" data-footer-credit hidden>Hero shader by Xor, from ' +
       '<a href="https://fragcoord.xyz" target="_blank" rel="noopener">fragcoord.xyz</a></p></footer>';
   }

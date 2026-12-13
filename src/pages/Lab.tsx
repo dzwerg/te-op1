@@ -230,7 +230,7 @@ export default function Lab() {
         <p className="muted lab-issues">
           {user?.provider === "github"
             ? <>See what shipped, report a bug, or request a feature for this site on <Link to="/issues">Site issues</Link>.</>
-            : <>Release notes and bug reports live on <a href="https://github.com/jstnfst/te-op1">GitHub</a>.
+            : <>Release notes and bug reports live on <a href="https://github.com/dzwerg/te-op1">GitHub</a>.
                 Sign in with GitHub to file issues from here.</>}
         </p>
       </section>

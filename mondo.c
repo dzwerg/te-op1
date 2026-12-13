@@ -5315,7 +5315,7 @@ static void proj_write_readme(const WCHAR *dir, const WCHAR *name) {
         "- Start a new project from this one: `mondo project init <new name> --from %s`\n\n"
         "Notes: the `readme.txt` files here (e.g. `tapes/<tape>/readme.txt`) go onto the OP-1 with a push;\n"
         "anything else you add (`NOTES.md`, ...) stays on the computer.\n\n"
-        "More: https://github.com/jstnfst/te-op1#mondo-project\n", n, n, n, n);
+        "More: https://github.com/dzwerg/te-op1#mondo-project\n", n, n, n, n);
     fclose(f);
 }
 

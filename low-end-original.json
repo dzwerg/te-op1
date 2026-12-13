@@ -1,0 +1,1 @@
+{"adsr":[64,16320,18943,11200,2048,5568,18432,15717],"fx_active":true,"fx_params":[9208,8825,9274,23551,0,0,0,0],"fx_type":"cwo","knobs":[17408,8840,-1000,0,0,0,0,0],"lfo_active":true,"lfo_params":[3048,3344,2000,2000,0,0,0,0],"lfo_type":"value","mtime":1738217000.0,"name":"low end","octave":0,"original_folder":"digital","synth_version":3,"type":"digital"}

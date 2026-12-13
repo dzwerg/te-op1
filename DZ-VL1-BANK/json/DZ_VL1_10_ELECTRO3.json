@@ -1,0 +1,1 @@
+{"adsr":[1600,6500,25800,3200,6140,64,5117,23000],"fx_active":false,"fx_params":[8000,10624,8328,10168,0,0,0,0],"fx_type":"delay","knobs":[12500,8700,26000,3800,16000,12700,25000,15000],"lfo_active":true,"lfo_params":[11600,10500,0,0,0,0,0,21483],"lfo_type":"tremolo","name":"DZ VL1 ELECTRO3","octave":0,"synth_version":2,"type":"dsynth"}

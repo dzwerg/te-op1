@@ -1,4 +1,4 @@
-﻿import { useState } from "react"
+import { useState } from "react"
 import { Link } from "react-router-dom"
 import { useAuth } from "../auth"
 import { apiSend } from "../api"
@@ -105,7 +105,7 @@ export default function Upload() {
         <p className="muted" style={{ margin: "10px 0" }}>
           Patches are stored as a small JSON blob. Curious how the
           <code> .aif</code> format was reverse-engineered? See the project on{" "}
-          <a href="https://github.com/jstnfst/te-op1">GitHub</a>
+          <a href="https://github.com/dzwerg/te-op1">GitHub</a>
         </p>
         <textarea
           value={text}

@@ -1,0 +1,1 @@
+{"adsr":[2700,8200,27000,4100,6140,64,5117,25000],"fx_active":false,"fx_params":[8000,10624,8328,10168,0,0,0,0],"fx_type":"delay","knobs":[12500,8700,26000,3800,16000,12700,25000,15000],"lfo_active":true,"lfo_params":[9100,460,0,0,0,0,0,0],"lfo_type":"tremolo","name":"DZ VL1 VIOLIN","octave":0,"synth_version":2,"type":"dsynth"}

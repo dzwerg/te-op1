@@ -131,8 +131,8 @@ export async function exchangeCode(
 
   const res = await fetch(c.token, { method: "POST", headers, body })
   if (!res.ok) throw new Error(`token exchange failed (${provider}): ${res.status} ${await res.text()}`)
-  const data = (await res.json()) as { access_token?: string }
-  if (!data.access_token) throw new Error(`no access_token from ${provider}`)
+  const data = (await res.json()) as { access_token?: string; error?: string }
+  if (!data.access_token) throw new Error(`OAuth ${provider}: ${data.error ?? "no_access_token"}`)
   return data.access_token
 }
 

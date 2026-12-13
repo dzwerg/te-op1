@@ -2,7 +2,7 @@
 // access token (see functions/_shared/db.ts getGithubToken) - issues and
 // reactions are created as the signed-in user, not a shared bot account.
 
-export const GITHUB_OWNER = "jstnfst"
+export const GITHUB_OWNER = "dzwerg"
 export const GITHUB_REPO = "te-op1"
 const API = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}`
 const USER_AGENT = "te-op1"

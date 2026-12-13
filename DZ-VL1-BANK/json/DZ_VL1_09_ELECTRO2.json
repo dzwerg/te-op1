@@ -1,0 +1,1 @@
+{"adsr":[64,4200,26000,2000,6140,64,5117,22500],"fx_active":false,"fx_params":[6112,9560,5584,12287,8000,8000,8000,8000],"fx_type":"spring","knobs":[16800,9500,0,0,0,0,0,0],"lfo_active":true,"lfo_params":[12600,13000,0,0,0,0,0,21483],"lfo_type":"tremolo","name":"DZ VL1 ELECTRO2","octave":1,"synth_version":2,"type":"pulse"}
