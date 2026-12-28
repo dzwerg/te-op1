@@ -1,5 +1,15 @@
 # te-op1
 
+**Original author: [Justin (jstnfst)](https://github.com/jstnfst).**
+
+This repository is an unofficial, noncommercial republication of Justin's original `jstnfst/te-op1` code, restored from a local Git backup after the original repository disappeared. The original Git history and author credits have been preserved. The restored website is maintained by [dzwerg](https://github.com/dzwerg); the original project and code are credited to Justin.
+
+**License:** [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), as documented for the original project by [Altstrument](https://altstrument.org/firmware/teenage-engineering-op-1-field/te-op1). The original license file was not found in the recovered snapshot, so this attribution records the catalog's reported license rather than an independently verified grant from Justin. See [LICENSE.md](LICENSE.md). Third-party materials retain their own licenses and rights.
+
+This republication is not an official release by Justin or Teenage Engineering.
+
+---
+
 A community patch library and a preset-format reference for the Teenage Engineering
 **OP-1 Field** (firmware 1.7.3), live at **https://te-op1.pages.dev**. This repo also
 holds `mondo`, the C toolkit that reads, writes, and moves OP-1 patch files.
